@@ -1,0 +1,7 @@
+{"merchant": "ABC123", "amount": 250, "method": "braille", "status": "success", "timestamp": "2025-10-23T21:11:54.567516"}
+{"merchant": "AllMart", "amount": 425, "method": "braille", "status": "success", "timestamp": "2025-10-23T21:12:27.033893"}
+{"merchant": "ABC123", "amount": 250, "method": "braille", "status": "failed", "timestamp": "2025-10-23T22:22:18.066672"}
+{"merchant": "ABC123", "amount": 250, "method": "braille", "status": "failed", "timestamp": "2025-10-23T22:22:38.336923"}
+{"merchant": "ABC123", "amount": 250, "method": "braille", "status": "success", "timestamp": "2025-10-23T22:22:56.338016"}
+{"merchant": "ABC123", "amount": 250, "method": "braille", "status": "failed", "timestamp": "2025-10-24T08:56:46.992520"}
+{"merchant": "AllMart", "amount": 425, "method": "braille", "status": "success", "timestamp": "2025-10-24T08:57:20.940454"}
